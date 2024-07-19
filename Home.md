@@ -62,6 +62,7 @@
     - **Args**: `{"type":"ConKill"}`
     - **Response**:
     [
+      ```json
       {
         "Domain": "200@192.168.43.121:64716",
         "Id-Hash": "None",
